@@ -1,0 +1,16 @@
+site_name: "Randrea — Docs"
+site_description: "Documentation technique, SEO et automatisation"
+site_author: "Rodolphe Andréa"
+
+theme:
+  name: material
+  language: fr
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.top
+    - search.highlight
+    - content.code.copy
+
+nav:
+  - Accueil: index.md
